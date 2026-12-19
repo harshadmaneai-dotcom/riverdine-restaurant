@@ -1,0 +1,14 @@
+{
+  "title": "RiverDine | Restaurant & Banquet, Nashik",
+  "publicAssets": [
+    {"src":"/images/riverdine/logo.jpg","source":"https://www.instagram.com/riverdine.restaurant/?hl=en","rights":"user-requested public profile asset","usage":"Original profile logo for navigation, footer, reviews, booking dialog and browser icons"},
+    {"src":"/images/riverdine/hero.webp","source":"Instagram post 2026-12-14","rights":"user-requested public profile asset","usage":"hero / venue"},
+    {"src":"/images/riverdine/cocktail.webp","source":"Instagram post 2026-12-16","rights":"user-requested public profile asset","usage":"story / cocktail"},
+    {"src":"/images/riverdine/dessert.webp","source":"Instagram post 2026-12-10","rights":"user-requested public profile asset","usage":"menu feature / dessert"},
+    {"src":"/images/riverdine/celebration.webp","source":"Instagram post 2026-12-01","rights":"user-requested public profile asset","usage":"event setup"},
+    {"src":"/images/riverdine/banquet.webp","source":"Instagram post 2026-11-26","rights":"user-requested public profile asset","usage":"banquet"},
+    {"src":"/images/riverdine/stage.webp","source":"Instagram post 2026-11-24","rights":"user-requested public profile asset","usage":"event stage"},
+    {"src":"/images/riverdine/drink.webp","source":"Instagram post 2026-11-23","rights":"user-requested public profile asset","usage":"drink"}
+  ],
+  "originals": "assets/riverdine-instagram-source/manifest.json"
+}

@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.env*
+!.env.example
+tsconfig.tsbuildinfo
+.freebuff
+.website-factory
+.website-recreation
+.vercel
