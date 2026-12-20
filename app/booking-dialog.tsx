@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { RiverDineLogo } from './river-dine-logo';
+import { WhatsAppIcon } from './social-icons';
 import {
   ArrowUpRight,
   ChevronDown,
-  MessageCircle,
   Minus,
   PartyPopper,
   Plus,
@@ -223,7 +223,7 @@ export function BookingDialog({ initialType, whatsapp, onDismiss }: Props) {
           </details>
           <div className="booking-submit">
             <button type="submit">
-              <MessageCircle />
+              <WhatsAppIcon />
               Continue in WhatsApp
               <ArrowUpRight />
             </button>

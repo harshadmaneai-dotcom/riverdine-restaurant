@@ -3,6 +3,7 @@
 import { ReactNode, useState, useRef, useEffect } from 'react';
 import { BookingDialog, type EnquiryType } from './booking-dialog';
 import { RiverDineLogo } from './river-dine-logo';
+import { InstagramIcon, WhatsAppIcon } from './social-icons';
 import { reveal, useScrollReveals } from './motion';
 import { fullAddress, maps } from './location';
 import {
@@ -18,7 +19,6 @@ import {
   Leaf,
   MapPin,
   Menu,
-  MessageCircle,
   Navigation,
   Phone,
   Star,
@@ -149,7 +149,7 @@ function ContactButtons() {
         Call now
       </a>
       <a className="button green" href={whatsapp}>
-        <MessageCircle />
+        <WhatsAppIcon />
         WhatsApp us
       </a>
     </>
@@ -206,7 +206,7 @@ function Gallery() {
         ))}
       </div>
       <a className="button outline follow" href={insta} {...reveal('up', 120)}>
-        <Camera /> Follow us on Instagram
+        <InstagramIcon /> Follow us on Instagram
       </a>
     </section>
   );
@@ -337,7 +337,7 @@ export default function Home() {
             <small>Find us</small>Savarkar Nagar, Nashik
           </a>
           <a href={insta} {...reveal('up', 270)}>
-            <Camera />
+            <InstagramIcon />
             <small>Follow along</small>@riverdine.restaurant
           </a>
         </section>
@@ -359,7 +359,7 @@ export default function Home() {
                 <div>
                   <em>Save room for dessert.</em>
                   <a className="button" href={insta}>
-                    <Camera />
+                    <InstagramIcon />
                     Explore
                   </a>
                 </div>
@@ -717,10 +717,10 @@ export default function Home() {
               <p>Good food. Good company. A place to gather.</p>
               <div className="social">
                 <a aria-label="Instagram" href={insta}>
-                  <Camera />
+                  <InstagramIcon />
                 </a>
                 <a aria-label="WhatsApp" href={whatsapp}>
-                  <MessageCircle />
+                  <WhatsAppIcon />
                 </a>
                 <a aria-label="Call RiverDine" href={dial}>
                   <Phone />
@@ -762,7 +762,7 @@ export default function Home() {
           Call
         </a>
         <a href={whatsapp}>
-          <MessageCircle />
+          <WhatsAppIcon />
           WhatsApp
         </a>
         <a href={maps}>
