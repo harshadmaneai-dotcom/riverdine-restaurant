@@ -66,6 +66,9 @@ const gallery = [
 const dial = 'tel:+' + phone;
 const whatsapp = 'https://wa.me/' + phone;
 const reviews = 'https://www.google.com/search?q=RiverDine+Restaurant+Banquet+Nashik+reviews';
+const hours = 'Open daily, 12 PM – 12 AM';
+const rating = '4.1';
+const reviewCount = '3,136';
 
 const sections = [
   ['home', 'Home'],
@@ -102,7 +105,7 @@ const offerings = [
   [Leaf, 'Indian flavours', 'A broad menu of Indian favourites and multi-cuisine plates.'],
   [GlassWater, 'Cocktails & drinks', 'Take a look at the cocktails and drinks on our Instagram.'],
   [MapPin, 'A Nashik address', 'Find RiverDine opposite Asaram Bapu Bridge in Savarkar Nagar.'],
-  [Clock3, 'Plan your visit', 'Call ahead to confirm today’s hours and availability.'],
+  [Clock3, 'Plan your visit', 'Open daily, 12 PM to 12 AM.'],
   [Users, 'Banquet enquiries', 'Ask the team about the available spaces for your event.'],
 ] as const;
 const details = [
@@ -111,7 +114,7 @@ const details = [
   ['Family gatherings', 'Speak to the team about seating for your group.', dial],
   ['Private celebrations', 'Share a date and guest count for a banquet.', '#events'],
   ['Getting here', 'Find us near Nandawan Lawns, off Gangapur Road.', maps],
-  ['Opening hours', 'Call us for today’s timings and table availability.', dial],
+  ['Opening hours', 'Open daily, 12 PM to 12 AM.', maps],
 ];
 function Brand({ onClick }: { onClick?: () => void }) {
   return (
@@ -544,9 +547,25 @@ export default function Home() {
             <div className="reviews">
               <a href={reviews} className="review-badge" {...reveal('left')}>
                 <RiverDineLogo />
-                RiverDine<small>Guest reviews ↗</small>
+                RiverDine<small>Rated {rating} on Google ↗</small>
               </a>
               <div className="dark" {...reveal('right', 120)}>
+                <div
+                  className="rating"
+                  aria-label={'Rated ' + rating + ' out of 5 from ' + reviewCount + ' Google reviews'}
+                >
+                  <strong>{rating}</strong>
+                  <div>
+                    <span className="stars" aria-hidden="true">
+                      <Star />
+                      <Star />
+                      <Star />
+                      <Star />
+                      <Star className="part" />
+                    </span>
+                    <small>{reviewCount} Google reviews</small>
+                  </div>
+                </div>
                 <span aria-hidden="true">“</span>
                 <h3>Your evening starts here.</h3>
                 <p>Read what guests say about dining and celebrating at RiverDine in Nashik.</p>
@@ -657,7 +676,7 @@ export default function Home() {
                 <Clock3 />
                 Opening hours
               </dt>
-              <dd>Call ahead to confirm today’s timings.</dd>
+              <dd>{hours}</dd>
             </dl>
             <div className="actions">
               <Directions />
@@ -680,7 +699,7 @@ export default function Home() {
             <br />
             <em>a good evening.</em>
           </h2>
-          <p>For table availability, today’s timings or a banquet enquiry, reach RiverDine directly.</p>
+          <p>For table availability or a banquet enquiry, reach RiverDine directly.</p>
           <div className="actions">
             <a className="button" href="#menu">
               View menu <ArrowRight />
@@ -724,7 +743,7 @@ export default function Home() {
             </div>
             <div>
               <h3>Opening hours</h3>
-              <a href={dial}>Call for today’s hours</a>
+              <a href={maps}>{hours}</a>
               <a className="text-link" href={maps}>
                 Find us on Google Maps
               </a>

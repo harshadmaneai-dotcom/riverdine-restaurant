@@ -914,6 +914,34 @@ figcaption {
   font-size: 38px;
   line-height: 1.12;
 }
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.rating strong {
+  font: 400 56px/1 var(--serif);
+  color: var(--accent);
+}
+.rating .stars {
+  display: flex;
+  gap: 3px;
+  color: var(--accent);
+}
+.rating .stars svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+.rating .stars svg.part {
+  opacity: 0.35;
+}
+.rating small {
+  display: block;
+  margin-top: 6px;
+  color: #f8f2e4b3;
+}
 .reviews p {
   margin-top: 20px;
 }
