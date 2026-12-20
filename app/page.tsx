@@ -123,11 +123,9 @@ function Brand({ onClick }: { onClick?: () => void }) {
     </a>
   );
 }
-function Photo({ index, hero = false }: { index: number; hero?: boolean }) {
+function Photo({ index }: { index: number }) {
   const item = gallery[index];
-  return (
-    <img className={'photo photo-' + index} src={item.src} alt={item.alt} loading={hero ? 'eager' : 'lazy'} />
-  );
+  return <img className={'photo photo-' + index} src={item.src} alt={item.alt} loading="lazy" />;
 }
 function SectionLabel({ children }: { children: ReactNode }) {
   return <div className="section-label">{children}</div>;
@@ -281,9 +279,6 @@ export default function Home() {
       <main id="main" ref={main} inert={mobileOpen}>
         <section className="hero dark" id="home">
           <div className="hero-copy">
-            <span className="ghost" aria-hidden="true">
-              01
-            </span>
             <SectionLabel>Savarkar Nagar • Nashik</SectionLabel>
             <h1>
               <span>A table for</span>{' '}
@@ -312,7 +307,12 @@ export default function Home() {
             </div>
           </div>
           <div className="hero-photo">
-            <Photo index={2} hero />
+            <img
+              className="photo"
+              src="/images/riverdine/dining-room.jpg"
+              alt="The dining room at RiverDine Restaurant & Banquet in Nashik"
+              loading="eager"
+            />
             <span>A table for every occasion · Nashik</span>
           </div>
           <a className="sideword" href={insta}>
